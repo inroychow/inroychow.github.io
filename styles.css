@@ -1,0 +1,337 @@
+/* ---------------------------------------------------------------
+   Palette: drawn from hydrologic mapping — deep channel, gauge
+   teal, floodplain wash, contour gray.
+   --------------------------------------------------------------- */
+
+:root {
+  --ink:        #12283a;   /* deep channel — body text */
+  --ink-soft:   #4a6072;   /* secondary text */
+  --paper:      #f3f6f4;   /* cool pale ground */
+  --paper-card: #ffffff;
+  --gauge:      #1f6f78;   /* accent — links, marks */
+  --gauge-deep: #14505a;
+  --floodplain: #d7e5e4;   /* wash for highlight bands */
+  --contour:    #c6d1cd;   /* hairlines */
+
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-util: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+
+/* ---------- base ---------- */
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.075rem;
+  font-weight: 400;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-columns {
+  max-width: 62rem;
+}
+
+main {
+  padding-bottom: 4rem;
+}
+
+/* ---------- type scale ---------- */
+
+h1, h2, h3, h4 {
+  font-family: var(--font-body);
+  color: var(--ink);
+  letter-spacing: -0.015em;
+  font-weight: 500;
+}
+
+h1.title {
+  font-size: clamp(2.1rem, 5vw, 3.1rem);
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 0.2em;
+}
+
+h2 {
+  font-size: 1.45rem;
+  margin-top: 2.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--contour);
+}
+
+h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-top: 1.9rem;
+  margin-bottom: 0.35rem;
+  letter-spacing: -0.005em;
+}
+
+p { margin-bottom: 1.05rem; }
+
+a {
+  color: var(--gauge);
+  text-decoration-color: var(--floodplain);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1.5px;
+}
+
+a:hover {
+  color: var(--gauge-deep);
+  text-decoration-color: var(--gauge);
+}
+
+/* ---------- utility face: eyebrows, labels, metadata ---------- */
+
+.eyebrow,
+.subtitle,
+.meta,
+.tag {
+  font-family: var(--font-util);
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  font-size: 0.7rem;
+  color: var(--ink-soft);
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 0.9rem;
+  color: var(--gauge);
+}
+
+.subtitle {
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  margin-bottom: 1.5rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.18rem 0.55rem;
+  margin: 0 0.3rem 0.3rem 0;
+  background: var(--floodplain);
+  color: var(--gauge-deep);
+  border-radius: 2px;
+  font-size: 0.66rem;
+}
+
+/* ---------- navbar ---------- */
+
+.navbar {
+  background-color: var(--paper) !important;
+  border-bottom: 1px solid var(--contour);
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.navbar-title {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1.18rem;
+  letter-spacing: -0.01em;
+  color: var(--ink) !important;
+}
+
+.navbar .nav-link {
+  font-family: var(--font-util);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-soft) !important;
+  padding-left: 0.9rem !important;
+  padding-right: 0.9rem !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--gauge) !important;
+  box-shadow: inset 0 -2px 0 var(--gauge);
+}
+
+/* ---------- signature: the stage rule ---------------------------
+   A hairline hydrograph — rising limb, crest, recession — used as
+   the divider between sections. It reads as a rule at a glance and
+   as a flood hydrograph on a second look.
+   --------------------------------------------------------------- */
+
+.stage-rule {
+  height: 26px;
+  margin: 3rem 0 2.5rem;
+  border: 0;
+  background-repeat: repeat-x;
+  background-position: left bottom;
+  background-size: 420px 26px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='26' viewBox='0 0 420 26'%3E%3Cpath d='M0 22 L60 22 L96 21 L128 12 L150 3 L168 8 L196 15 L240 19 L300 21 L360 22 L420 22' fill='none' stroke='%231f6f78' stroke-width='1.25' stroke-linejoin='round' opacity='0.55'/%3E%3Cpath d='M0 25 L420 25' stroke='%23c6d1cd' stroke-width='1'/%3E%3C/svg%3E");
+}
+
+/* ---------- profile block on the About page ---------- */
+
+.profile {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 2.4rem;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.profile img {
+  width: 100%;
+  border-radius: 2px;
+  border: 1px solid var(--contour);
+}
+
+.profile-contact {
+  font-family: var(--font-util);
+  font-size: 0.78rem;
+  line-height: 2;
+  margin-top: 1.1rem;
+  color: var(--ink-soft);
+}
+
+/* ---------- research entries ---------- */
+
+.entry {
+  padding: 1.35rem 0 1.35rem 1.25rem;
+  border-left: 2px solid var(--floodplain);
+  margin-bottom: 0.5rem;
+  transition: border-color 0.18s ease;
+}
+
+.entry:hover { border-left-color: var(--gauge); }
+
+.entry .status {
+  font-family: var(--font-util);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--gauge);
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.entry .paper-title {
+  font-size: 1.06rem;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 0.25rem;
+}
+
+.entry .authors,
+.entry .venue {
+  font-size: 0.93rem;
+  color: var(--ink-soft);
+  margin-bottom: 0.2rem;
+}
+
+.entry .authors .me { color: var(--ink); font-weight: 500; }
+
+.entry .summary { font-size: 0.97rem; margin: 0.6rem 0 0.5rem; }
+
+.entry .links {
+  font-family: var(--font-util);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+}
+
+.entry .links a { margin-right: 0.9rem; }
+
+/* ---------- teaching list ---------- */
+
+.course {
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--contour);
+}
+
+.course:last-child { border-bottom: 0; }
+
+.course .term {
+  font-family: var(--font-util);
+  font-size: 0.7rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.course .name { font-weight: 500; font-size: 1.03rem; }
+.course .role { font-size: 0.94rem; color: var(--ink-soft); }
+
+/* ---------- CV page ---------- */
+
+.cv-download {
+  display: inline-block;
+  font-family: var(--font-util);
+  font-size: 0.75rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--gauge);
+  border-radius: 2px;
+  color: var(--gauge);
+  text-decoration: none;
+}
+
+.cv-download:hover {
+  background: var(--gauge);
+  color: #fff;
+}
+
+.cv-row {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  gap: 1.5rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--contour);
+}
+
+.cv-row:last-child { border-bottom: 0; }
+
+.cv-row .when {
+  font-family: var(--font-util);
+  font-size: 0.76rem;
+  color: var(--ink-soft);
+  padding-top: 0.2rem;
+}
+
+.cv-row .what .where { color: var(--ink-soft); font-size: 0.95rem; }
+
+/* ---------- footer ---------- */
+
+.nav-footer {
+  border-top: 1px solid var(--contour);
+  font-family: var(--font-util);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: var(--ink-soft);
+  padding-top: 1.4rem;
+}
+
+/* ---------- responsive ---------- */
+
+@media (max-width: 700px) {
+  .profile {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+  .profile img { max-width: 190px; }
+  .cv-row { grid-template-columns: 1fr; gap: 0.2rem; }
+  body { font-size: 1.02rem; }
+}
+
+/* ---------- accessibility floor ---------- */
+
+a:focus-visible,
+.navbar .nav-link:focus-visible,
+.cv-download:focus-visible {
+  outline: 2px solid var(--gauge);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

@@ -1,0 +1,73 @@
+---
+title: "Teaching"
+date-modified: last-modified
+---
+
+::: {.subtitle}
+Courses taught, mentoring, and what I am prepared to teach. Syllabi available on
+request.
+:::
+
+## Approach
+
+Two or three short paragraphs — a compressed version of your teaching statement,
+not a duplicate of it. The useful thing here is a specific claim about how you
+teach and one concrete example of it in practice. Search committees read a lot of
+generic statements about active learning; a real example of an assignment you
+designed and what students did with it is worth more than a paragraph of
+philosophy.
+
+For quantitative and methods courses, say something about how you handle the wide
+range of prior programming experience students arrive with. That is the practical
+question a hiring department actually has.
+
+<hr class="stage-rule">
+
+## Courses taught
+
+::: {.course}
+::: {.term}[Term Year] · [Institution]:::
+::: {.name}[Environmental Policy Analysis]:::
+::: {.role}Teaching assistant, undergraduate. [Enrollment]. [One line: sections led, materials developed, what you were responsible for.]:::
+:::
+
+::: {.course}
+::: {.term}[Term Year] · [Institution]:::
+::: {.name}[Environmental Policy Analysis]:::
+::: {.role}Teaching assistant, master's level. [One line.]:::
+:::
+
+::: {.course}
+::: {.term}[Term Year] · [Institution]:::
+::: {.name}[Graduate seminar in ecosystem services]:::
+::: {.role}Designed and led. [One line on the structure — reading list, format, how many students.]:::
+:::
+
+::: {.course}
+::: {.term}[Term Year] · [Institution]:::
+::: {.name}NSF GRFP grant-writing workshop:::
+::: {.role}Designed and taught. Participants went on to one fellowship award and several honorable mentions.:::
+:::
+
+<hr class="stage-rule">
+
+## Mentoring
+
+::: {.course}
+::: {.name}Undergraduate research assistant, [Year]:::
+::: {.role}Mentored through a systematic literature review that became the foundation of my first dissertation chapter. [Add outcome if there is one — presentation, co-authorship, graduate admission.]:::
+:::
+
+<hr class="stage-rule">
+
+## Prepared to teach
+
+Listing this is genuinely useful to a search committee, because it answers the
+question they are asking while they read your file. Group them so the range is
+visible at a glance.
+
+**Core courses.** [Introduction to Physical Geography] · [Human–Environment Geography] · [Environmental Policy]
+
+**Methods.** [Introductory statistics for geographers] · [GIS and spatial analysis] · [Applied econometrics / causal inference] · [Programming for spatial data in R]
+
+**Advanced and seminar.** [Climate adaptation policy] · [Disaster risk and vulnerability] · [Ecosystem services] · [Political economy of the environment]
